@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-libre: "Libre Franklin", sans-serif;
+  --font-inter: "Inter", sans-serif;
+  --font-comfortaa: "Comfortaa", cursive;
+  --color-primary: #FF9543;
+  --color-primary-light: #FDEFCC;
+  --color-secondary: #60A6E4;
+  --color-secondary-dark: #3E7DB4;
+  --color-secondary-light: #E9F4FF;
+  --color-input-bg: #F4F3EF;
+  --color-600: #2B2B2B;
+  --color-500: #2A2A2A;
+  --color-400: #A5A5A5;
+  --color-sub-title: #818181;
+  --color-200: #A4A4A4;
+  --color-100: #BDBDBD;
+  --color-border: #DAD8D6;
+  --color-border-gray: #BBBBBB;
+  --color-placeholder: #868686;
+}
+
+@layer components {
+  .btn {
+    @apply cursor-pointer hover:opacity-70 ;
+  }
+
+  /* .btn-primary {
+    @apply bg-blue-600 text-white hover:bg-blue-700 active:bg-blue-800;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-200 text-gray-800 hover:bg-gray-300 active:bg-gray-400;
+  }
+
+  .btn-outline {
+    @apply border border-blue-600 text-blue-600 hover:bg-blue-100 active:bg-blue-200;
+  }
+
+  .btn-danger {
+    @apply bg-red-600 text-white hover:bg-red-700 active:bg-red-800;
+  } */
+}
+
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  /* color-scheme: light; */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #ffffff;
+    --foreground: #171717;
+    /* --background: #0a0a0a;
+    --foreground: #ededed; */
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  /* font-family: Arial, Helvetica, sans-serif; */
+}
+
+/* .scrollbar {
+  scrollbar-width:thin;
+  scrollbar-color: #8F8F8F #D9D9D9;
+} */
+
+
+/* For Chrome, EDGE, Opera, Others */
+.style-scrollbar::-webkit-scrollbar {
+  width: 7px;
+}
+
+.style-scrollbar::-webkit-scrollbar-track { 
+  background: #D9D9D9;
+  border-radius: 9px;
+}
+
+.style-scrollbar::-webkit-scrollbar-thumb { 
+  background:#8F8F8F;
+  border-radius: 9px;
+}
